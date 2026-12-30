@@ -1,0 +1,20 @@
+ID	Registro de aprobación	Disposición	Consecuencia verificable
+TR-D01	Ratificada	Conservar original como referencia histórica	Identificar el corte por commit y árbol. Sin edición del original
+TR-D02	Ratificada	Reutilizar inicialmente solo componentes con derechos acreditados	Inventario de origen y autorización por pieza antes de incorporar
+TR-D03	Ratificada	MIT para desarrollo propio condicionada a la procedencia	Separar material propio, heredado y de terceros. No relicenciar el conjunto por defecto
+TR-D04	Ratificada	Separar interfaz, procesamiento tipográfico y proveedores	El motor debe poder probarse sin pantalla ni red
+TR-D05	Ratificada	Funciones esenciales locales	Arranque y análisis sin CDN, proxy, credenciales ni caché de red
+TR-D06	Ratificada	Resolver alertas aplicables antes de distribuir	Justificar alcance por artefacto, entorno y dependencia con evidencia
+TR-D07	Ratificada	Validación estructural y funcional obligatoria	Dictámenes separados y reproducibles con muestras autorizadas
+TR-D08	Ratificada	Delimitar alcance antes de elegir tecnología	La elección de lenguajes, bibliotecas y empaquetado queda abierta
+TR-D09	A seleccionada	Inspeccionar, validar y comparar fuentes locales	Originales en solo lectura
+TR-D10	A seleccionada	Prioridad al escritorio Windows sin conexión	Validación en Windows sin caché ni red
+TR-D11	A seleccionada	Informe JSON exportable	Excluir binarios tipográficos y rutas privadas
+TR-D12	Ratificada TR-02.1	TTF y OTF estáticos	Una cara, TrueType o CFF
+TR-D13	Ratificada TR-02.1	Identificación inicial de variables	Evaluación completa diferida
+TR-D14	Ratificada TR-02.1	Comparación de dos fuentes	Dos vistas simultáneas, ampliación diferida
+TR-D15	Ratificada TR-02.1	Sesión temporal	Sin base de datos persistente
+TR-D16	Ratificada TR-02.1	Motor aislado e interrumpible	Conservar control de sesión ante interrupción
+TR-D17	Ratificada TR-02.1	Privacidad JSON	Excluir rutas, binarios y textos personales
+TR-D18	Ratificada TR-02.1	Aplicación local modular	Cuatro módulos
+TR-D19	Ratificada TR-02.1	Proveedores externos diferidos	Solo entrada local en esta versión
