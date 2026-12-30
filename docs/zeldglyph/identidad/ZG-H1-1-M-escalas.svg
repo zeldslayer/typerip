@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="72" viewBox="0 0 256 72" role="img">
+<title>ZeldGlyph · H1-1-M a 16, 24, 32 y 48 píxeles</title>
+<rect width="256" height="72" rx="8" fill="#FFFFFF"/>
+<defs>
+<g id="marca">
+<rect width="240" height="240" rx="48" fill="#0C2746"/>
+<path fill="#E5A93C" d="M181 105 C219 82 191 66 165 84 C128 108 104 192 139 193 Q167 196 180 151 Q173 147 153 155 L150 141 C173 127 196 147 220 133 L225 141 Q221 144 208 151 L187 207 H176 L175 194 C141 232 77 212 101 141 C116 93 155 62 192 62 C232 62 233 100 195 109 Q181 113 181 105Z"/>
+<path fill="#FFFFFF" d="M62 71 C23 63 39 15 79 27 C102 34 105 54 142 32 Q157 21 160 34 Q161 40 147 48 L63 133 Q76 125 96 139 C120 155 135 131 112 121 L116 112 C153 119 137 184 92 158 Q65 138 33 160 C21 168 12 156 23 146 L111 58 C89 65 78 37 59 48 Q45 60 67 60 Z"/>
+</g>
+</defs>
+<use href="#marca" transform="translate(24 28) scale(0.0666666666667)"/>
+<use href="#marca" transform="translate(84 24) scale(0.1)"/>
+<use href="#marca" transform="translate(144 20) scale(0.133333333333)"/>
+<use href="#marca" transform="translate(200 12) scale(0.2)"/>
+</svg>
