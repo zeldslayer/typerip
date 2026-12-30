@@ -37,7 +37,11 @@ La identidad de archivo utiliza SHA-256 de los bytes completos. La identidad de 
 | Función | Conforme al perfil, con diferencias, no evaluable | Sin referencia independiente mostrar observación sin certificar fidelidad |
 | Evidencia de uso | Desconocida, declarada, acreditada para una operación, restringida | Los metadatos internos no conceden permisos por sí mismos |
 
-El JSON versionado incluye identificador de perfil público o indicación de muestra privada omitida, versión del motor, identificador de entrada, huella si procede, índice, estados, códigos de diagnóstico y totales. Los textos privados solo producen métricas agregadas y una marca de reproducción limitada. No exportar rutas, nombres de archivo, binarios, texto personal, secuencias que lo reconstruyan, metadatos libres, documentos de licencia, enlaces privados ni excepciones sin filtrar. La huella permite correlación entre informes. Advertirlo antes de guardar.
+El informe JSON incluye las versiones del esquema y del motor, el perfil, el identificador de entrada, la huella si procede, el índice, los estados, los códigos de diagnóstico y los totales.
+
+RF16 y RN05 distinguen dos datos independientes. Para el perfil se registra su identificador público o, si es privado, solo la indicación «perfil privado». Por separado se indica si se omitió una muestra privada. Para un perfil público con texto privado se conserva el identificador público y se marca la omisión. Del texto privado solo se exportan métricas agregadas y una marca de reproducción limitada. La omisión del texto nunca sustituye al dato de perfil.
+
+No exportar rutas, nombres de archivo, binarios, texto personal, secuencias que lo reconstruyan, metadatos libres, documentos de licencia, enlaces privados ni excepciones sin filtrar. La huella permite correlación entre informes. Advertirlo antes de guardar.
 
 Guardar es una acción explícita. Se rechaza un destino que coincida con cualquier original incluso por alias. Si el destino ya existe se exige consentimiento para reemplazarlo. Si no puede garantizarse su protección, se cancela el guardado. Ante error se conserva el resultado en sesión y el archivo anterior intacto.
 
